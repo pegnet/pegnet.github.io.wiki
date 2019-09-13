@@ -7,6 +7,6 @@ This is a static website - to make changes:
 3. Ask in Discord https://discord.gg/V6T7mCW to decide either:
    * push changes directly to `develop` 
    * For large/experimental changes - make a new branch
-4. When there is consensus is formed in discord about a change:
+4. When consensus is formed in discord about the acceptance of a change:
    * push Develop -> Master to make the site live
 5. Tag a new release for historical reference
